@@ -1,5 +1,4 @@
 bin/
 obj/
-backup-v3/
 *.user
 .vs/
